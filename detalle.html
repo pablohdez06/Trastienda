@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle del libro · La Trastienda</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header>
+    <a href="index.html" aria-label="Volver al inicio">
+      <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m12 19-7-7 7-7"></path>
+        <path d="M19 12H5"></path>
+      </svg>
+    </a>
+    <a href="index.html">La Trastienda</a>
+  </header>
+
+  <main>
+    <article class="book-detail">
+      <div class="book-cover-wrap">
+        <img class="card-cover" src="img/portada_el-silencio-de-la-ciudad-blanca_eva-garcia-saenz-de-urturi_201704051340.jpg" alt="Portada de El silencio de la ciudad blanca">
+        <span class="badge badge--featured">Más vendido</span>
+      </div>
+
+      <h1>El silencio de la ciudad blanca</h1>
+      <p class="book-author">Eva García Sáenz de Urturi</p>
+      <p class="book-price">20,90 €</p>
+
+      <button type="button" class="btn-primary" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
+
+      <section class="book-synopsis">
+        <h2>Sinopsis</h2>
+        <p>Vitoria, 2019. Los cadáveres de una pareja de jóvenes de veinte años aparecen desnudos en la cripta de la Catedral Vieja. El inspector Unai López de Ayala, alias Kraken, investiga unos asesinatos rituales que remiten a los crímenes ocurridos dos décadas atrás.</p>
+        <p>Una investigación contrarreloj donde el pasado y el presente se entrelazan en cada rincón de la ciudad.</p>
+      </section>
+
+      <section>
+        <h2>Ficha técnica</h2>
+        <ul class="book-specs">
+          <li><strong>ISBN:</strong> 978-84-08-15420-4</li>
+          <li><strong>Páginas:</strong> 480</li>
+          <li><strong>Editorial:</strong> Planeta</li>
+          <li><strong>Encuadernación:</strong> Tapa dura</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+    <h2 id="titulo-modal-cesta">Añadido a tu cesta</h2>
+    <p>El libro se ha guardado en tu cesta. ¿Qué quieres hacer ahora?</p>
+    <a href="carrito.html">Ir a la cesta</a>
+    <form method="dialog">
+      <button type="submit">Seguir comprando</button>
+    </form>
+  </dialog>
+</body>
+</html>
