@@ -191,9 +191,15 @@ nav {
   display: block;
   background-color: var(--bg-card);
   border: 1px solid var(--border-subtle);
-  border-radius: 8px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
   padding: 1rem;
   margin-block-end: 1rem;
+
+  &:hover {
+    box-shadow: var(--shadow-md);
+  }
 
   h3 {
     margin: 0 0 0.25rem;
