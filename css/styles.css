@@ -243,6 +243,7 @@ nav {
   margin-block-end: 1rem;
   position: relative;
   isolation: isolate;
+  
 
   &:hover {
     box-shadow: var(--shadow-md);
@@ -282,6 +283,7 @@ nav {
     font: inherit;
     line-height: 1.4;
     cursor: pointer;
+    border-radius: var(--radius-md);
 
     &:hover {
       background-color: var(--brand-hover);
@@ -354,6 +356,20 @@ article:has(.badge:not(:empty)) {
   height: 100dvh;
   padding: 1.5rem;
   border: 0;
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  box-shadow: var(--shadow-lg);
+
+  &::backdrop {
+    background-color: var(--bg-backdrop);
+  }
+}
+
+.modal {
+  max-width: min(90vw, 350px);
+  padding: 1.5rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
   background-color: var(--bg-card);
   color: var(--text-main);
   box-shadow: var(--shadow-lg);
