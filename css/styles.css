@@ -93,7 +93,25 @@ a {
 }
 
 button[aria-label] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  color: #ffffff;
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
   cursor: pointer;
+
+  &:hover {
+    color: var(--color-primary-100);
+    background-color: rgb(255 255 255 / 0.12);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+  }
 }
 
 img,
