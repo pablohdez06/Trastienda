@@ -173,10 +173,10 @@ nav {
 .card {
   display: block;
   background-color: var(--bg-card);
-  border: 2px solid var(--border-subtle);
+  border: 1px solid var(--border-subtle);
   border-radius: 8px;
   padding: 1rem;
-  margin-block-end: 0.75rem;
+  margin-block-end: 1rem;
 
   h3 {
     margin: 0 0 0.25rem;
