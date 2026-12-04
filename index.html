@@ -30,22 +30,15 @@
       </svg>
     </button>
     <aside id="menu-drawer" popover class="drawer" aria-label="Menú lateral">
-    <button type="button" popovertarget="menu-drawer" popovertargetaction="hide" aria-label="Cerrar menú">✕</button>
-    <p>La Trastienda</p>
-    <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="explorar.html">Explorar</a></li>
-      <li><a href="carrito.html">Cesta</a></li>
-      <li><a href="perfil.html">Perfil</a></li>
-    </ul>
+      <button type="button" popovertarget="menu-drawer" popovertargetaction="hide" aria-label="Cerrar menú">✕</button>
+      <p>La Trastienda</p>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="explorar.html">Explorar</a></li>
+        <li><a href="carrito.html">Cesta</a></li>
+        <li><a href="perfil.html">Perfil</a></li>
+      </ul>
     </aside>
-    <button> 
-      <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <line x1="4" y1="6" x2="20" y2="6"></line>
-        <line x1="4" y1="12" x2="20" y2="12"></line>
-        <line x1="4" y1="18" x2="20" y2="18"></line>
-      </svg>
-    </button>
   </header>
 
   <main>
@@ -83,20 +76,20 @@
         <h3><a href="detalle.html">El silencio de la ciudad blanca</a></h3>
         <p class="autor">Eva García Sáenz de Urturi</p>
         <p class="precio">20,90 €</p>
-        <button type="button">Añadir a la cesta</button>
+        <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
       </article>
       <article class="card">
         <span class="badge"></span>
         <h3><a href="detalle.html">Ciudad sin sombras</a></h3>
         <p class="autor">Nombre Autor</p>
         <p class="precio">16,90 €</p>
-        <button type="button">Añadir a la cesta</button>
+        <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
       </article>
       <article class="card">
         <h3><a href="detalle.html">Lejos del silencio</a></h3>
         <p class="autor">Nombre Autor</p>
         <p class="precio">14,95 €</p>
-        <button type="button">Añadir a la cesta</button>
+        <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
       </article>
     </section>
   </main>
