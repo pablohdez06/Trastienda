@@ -55,6 +55,15 @@
   --text-xl:   1.25rem;   /* H2 (20 px) */
   --text-2xl:  1.5rem;    /* H1 (24 px) */
   --text-3xl:  1.875rem;  /* Display (30 px) */
+
+  /* Radios de esquina */
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Sombras de elevación */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
 }
 
 /* ==========================================
