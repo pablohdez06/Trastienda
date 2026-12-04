@@ -64,6 +64,12 @@
   --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
   --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
   --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  
+  /* Escala de capas (z-index) y fondo de overlays */
+  --z-sticky: 20;
+  --z-overlay: 40;
+  --z-modal: 50;
+  --bg-backdrop: rgb(15 23 42 / 0.55);
 }
 
 /* ==========================================
