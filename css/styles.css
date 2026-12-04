@@ -1,43 +1,47 @@
 /* ==========================================
-   0. RESET DE CAJA
+0. RESET DE CAJA
    ========================================== */
 *, *::before, *::after {
   box-sizing: border-box;
 }
 
 /* ==========================================
-   1. TOKENS (Figma → :root)
+1. TOKENS (Figma → :root)
    ========================================== */
 :root {
   /* Primary */
-  --color-primary-50:  #eff6ff;
-  --color-primary-100: #dbeafe;
-  --color-primary-200: #bfdbfe;
-  --color-primary-300: #93c5fd;
-  --color-primary-400: #60a5fa;
-  --color-primary-500: #2563eb;
-  --color-primary-600: #1d4ed8;
-  --color-primary-700: #1d40af;
-  --color-primary-800: #1e3a8a;
-  --color-primary-900: #172554;
+  --color-primary-50:  #dbd6ff;
+  --color-primary-100: #b6adff;
+  --color-primary-200: #9284ff;
+  --color-primary-300: #6e5aff;
+  --color-primary-400: #4931ff;
+  --color-primary-500: #2508FF;
+  --color-primary-600: #1900d2;
+  --color-primary-700: #13009e;
+  --color-primary-800: #0c0069;
+  --color-primary-900: #060035;
 
   /* Neutral */
-  --color-neutral-50:  #f8fafc;
-  --color-neutral-100: #f1f5f9;
-  --color-neutral-200: #e2e8f0;
-  --color-neutral-300: #cbd5e1;
-  --color-neutral-500: #64748b;
-  --color-neutral-800: #1e293b;
-  --color-neutral-900: #0f172a;
+  --color-neutral-50:  #f7f7f9;
+  --color-neutral-100: #efeff3;
+  --color-neutral-200: #e8e7ed;
+  --color-neutral-300: #e0dee7;
+  --color-neutral-400: #d8d6e1;
+  --color-neutral-500: #ffa108;
+  --color-neutral-600: #a19db7;
+  --color-neutral-700: #726c93;
+  --color-neutral-800: #4c4862;
+  --color-neutral-900: #262431;
 
   /* Acento en oklch (aprox. #fbbf24, ámbar del badge) */
   --color-accent-oklch: oklch(0.87 0.17 85);
 
   /* Semánticas */
   --bg-page:       var(--color-neutral-50);
-  --bg-card:       #ffffff;
+  --bg-surface:    #ffffff;
+  --bg-card:       var(--bg-surface);
   --text-main:     var(--color-neutral-900);
-  --text-muted:    var(--color-neutral-500);
+  --text-muted:    var(--color-neutral-700);
   --border-subtle: var(--color-neutral-200);
   --brand:         var(--color-primary-500);
   --brand-hover:   var(--color-primary-600);
@@ -73,11 +77,9 @@
 }
 
 /* ==========================================
-   2. BASE
+2. BASE
    ========================================== */
 body {
-  display: flex;
-  flex-direction: column;
   min-height: 100dvh;
   max-width: 393px;
   margin-inline: auto;
@@ -91,7 +93,6 @@ body {
 }
 
 main {
-  flex: 1;
   padding-block-end: 5rem;
 }
 
@@ -100,9 +101,7 @@ a {
 }
 
 button[aria-label] {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: inline-block;
   background: transparent;
   border: 0;
   color: var(--text-main);
@@ -137,7 +136,7 @@ svg {
 }
 
 /* ==========================================
-   3. TITULARES
+3. TITULARES
    ========================================== */
 h1, h2, h3 {
   font-family: var(--font-display);
@@ -164,7 +163,7 @@ h3 {
 }
 
 /* ==========================================
-   4. CABECERA
+4. CABECERA
    ========================================== */
 header {
   position: sticky;
@@ -182,10 +181,10 @@ header {
 }
 
 /* ==========================================
-   5. NAVEGACIÓN INFERIOR
+5. NAVEGACIÓN INFERIOR
    ========================================== */
 nav {
-  background-color: var(--bg-card);
+  background-color: var(--bg-surface);
   border-top: 1px solid var(--border-subtle);
 
   &[aria-label="Secciones de la app"] {
@@ -195,22 +194,25 @@ nav {
     max-width: 393px;
     margin-inline: auto;
     z-index: var(--z-sticky);
+    background-color: var(--bg-surface);
   }
 
   ul {
     list-style: none;
     padding: 0;
     margin: 0;
-    display: flex;
-    justify-content: space-around;
+  }
+
+  li {
+    display: block;
   }
 
   a {
     display: block;
-    padding: 0.75rem 0.5rem;
+    padding: 0.5rem 0.75rem;
     font-size: var(--text-sm);
     line-height: 1.4;
-    color: var(--text-muted);
+    color: var(--text-main);
     text-decoration: none;
 
     &[aria-current="page"] {
@@ -219,7 +221,7 @@ nav {
     }
 
     &:hover {
-      color: var(--text-main);
+      color: var(--brand-hover);
     }
 
     &:focus-visible {
@@ -230,11 +232,11 @@ nav {
 }
 
 /* ==========================================
-   6. TARJETAS Y BOTÓN PRINCIPAL
+6. TARJETAS Y BOTÓN PRINCIPAL
    ========================================== */
 .card {
   display: block;
-  background-color: var(--bg-card);
+  background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
   overflow: hidden;
@@ -274,9 +276,7 @@ nav {
 
 .card button,
 .btn-primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: inline-block;
   min-height: 2.75rem;
   background-color: var(--brand);
   color: #fff;
@@ -314,7 +314,7 @@ h2 + .card {
 }
 
 /* ==========================================
-   7. BADGE Y DETALLE DE LIBRO
+7. BADGE Y DETALLE DE LIBRO
    ========================================== */
 .badge {
   display: inline-block;
@@ -339,7 +339,7 @@ h2 + .card {
   z-index: 1;
 }
 
-article:has(.badge:not(:empty)) {
+.card:has(.badge:not(:empty)) {
   border-color: var(--brand);
   box-shadow: 0 0 0 2px oklch(0.55 0.22 260 / 0.15);
 }
@@ -378,7 +378,7 @@ article:has(.badge:not(:empty)) {
 }
 
 /* ==========================================
-   8. TEXTO LARGO Y FICHA DE DETALLE
+8. TEXTO LARGO Y FICHA DE DETALLE
    ========================================== */
 .sinopsis,
 .book-synopsis {
@@ -411,7 +411,7 @@ article:has(.badge:not(:empty)) {
 }
 
 /* ==========================================
-   9. OVERLAYS: DRAWER Y MODAL
+9. OVERLAYS: DRAWER Y MODAL
    ========================================== */
 .drawer {
   position: fixed;
@@ -424,12 +424,34 @@ article:has(.badge:not(:empty)) {
   height: 100dvh;
   padding: 1.5rem;
   border: 0;
-  background-color: var(--bg-card);
+  background-color: var(--bg-surface);
   color: var(--text-main);
   box-shadow: var(--shadow-lg);
 
   @media (min-width: 768px) {
     width: 300px;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+  }
+
+  li {
+    margin-block-end: 0.5rem;
+  }
+
+  a {
+    display: block;
+    padding-block: 0.35rem;
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 500;
+
+    &:hover {
+      color: var(--brand);
+    }
   }
 
   &::backdrop {
@@ -442,7 +464,7 @@ article:has(.badge:not(:empty)) {
   padding: 1.5rem;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
-  background-color: var(--bg-card);
+  background-color: var(--bg-surface);
   color: var(--text-main);
   box-shadow: var(--shadow-lg);
 
@@ -452,7 +474,7 @@ article:has(.badge:not(:empty)) {
 }
 
 /* ==========================================
-   10. CESTA (carrito.html)
+10. CESTA (carrito.html)
    ========================================== */
 .cesta-lista {
   list-style: none;
@@ -471,9 +493,7 @@ article:has(.badge:not(:empty)) {
 }
 
 .cesta-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.75rem;
+  display: block;
 }
 
 .cesta-portada {
@@ -481,13 +501,12 @@ article:has(.badge:not(:empty)) {
   aspect-ratio: 2 / 3;
   object-fit: cover;
   border-radius: var(--radius-md);
-  flex-shrink: 0;
+  float: left;
+  margin-inline-end: 0.75rem;
+  margin-block-end: 0.5rem;
 }
 
 .cesta-info {
-  flex: 1;
-  min-width: 0;
-
   h2 {
     margin: 0 0 0.25rem;
     font-size: var(--text-base);
@@ -501,32 +520,36 @@ article:has(.badge:not(:empty)) {
 }
 
 .cesta-cantidad {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
+  display: inline-block;
+  margin-block-end: 0.5rem;
+
+  span {
+    margin-inline: 0.35rem;
+  }
 }
 
 .cesta-precio {
   margin: 0;
   font-weight: 700;
-  white-space: nowrap;
+  clear: both;
 }
 
 main dl div {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
   padding-block: 0.35rem;
 }
 
+main dl dt {
+  display: inline;
+}
+
 main dl dd {
-  margin: 0;
+  display: inline;
+  margin: 0 0 0 0.5rem;
   font-weight: 600;
 }
 
 /* ==========================================
-   11. PSEUDOELEMENTOS DECORATIVOS Y SELECCIÓN
+11. PSEUDOELEMENTOS DECORATIVOS Y SELECCIÓN
    ========================================== */
 section > h2 {
   &::after {
