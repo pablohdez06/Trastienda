@@ -524,3 +524,33 @@ main dl dd {
   margin: 0;
   font-weight: 600;
 }
+
+/* ==========================================
+   11. PSEUDOELEMENTOS DECORATIVOS Y SELECCIÓN
+   ========================================== */
+section > h2 {
+  &::after {
+    content: "";
+    display: block;
+    width: 2.5rem;
+    height: 3px;
+    margin-block-start: 0.35rem;
+    background-color: var(--brand);
+    border-radius: 9999px;
+  }
+}
+
+.badge--featured::before {
+  content: "";
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-inline-end: 0.4rem;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+::selection {
+  background-color: var(--color-primary-100);
+  color: var(--text-main);
+}
