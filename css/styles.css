@@ -241,6 +241,8 @@ nav {
   box-shadow: var(--shadow-sm);
   padding: 1rem;
   margin-block-end: 1rem;
+  position: relative;
+  isolation: isolate;
 
   &:hover {
     box-shadow: var(--shadow-md);
@@ -317,6 +319,13 @@ h2 + .card {
 
 .badge:empty {
   display: none;
+}
+
+.card .badge {
+  position: absolute;
+  inset-block-start: 0.75rem;
+  inset-inline-start: 0.75rem;
+  z-index: 1;
 }
 
 article:has(.badge:not(:empty)) {
