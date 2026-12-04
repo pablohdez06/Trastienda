@@ -105,14 +105,14 @@ button[aria-label] {
   justify-content: center;
   background: transparent;
   border: 0;
-  color: #ffffff;
+  color: var(--text-main);
   padding: 0.5rem;
   border-radius: var(--radius-md);
   cursor: pointer;
 
   &:hover {
-    color: var(--color-primary-100);
-    background-color: rgb(255 255 255 / 0.12);
+    color: var(--color-neutral-800);
+    background-color: var(--color-neutral-100);
   }
 
   &:focus-visible {
@@ -352,13 +352,18 @@ article:has(.badge:not(:empty)) {
   inset-inline-start: 0;
   inset-inline-end: auto;
   margin: 0;
-  width: min(75vw, 295px);
+  width: min(80vw, 295px);
+  max-width: 100%;
   height: 100dvh;
   padding: 1.5rem;
   border: 0;
   background-color: var(--bg-card);
   color: var(--text-main);
   box-shadow: var(--shadow-lg);
+
+  @media (min-width: 768px) {
+    width: 300px;
+  }
 
   &::backdrop {
     background-color: var(--bg-backdrop);
@@ -377,4 +382,78 @@ article:has(.badge:not(:empty)) {
   &::backdrop {
     background-color: var(--bg-backdrop);
   }
+}
+
+/* ==========================================
+   10. CESTA (carrito.html)
+   ========================================== */
+.cesta-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+
+.cesta-fila {
+  padding-block: 1rem;
+  margin-block-end: 0.75rem;
+  border-block-end: 1px solid var(--border-subtle);
+
+  &:last-child {
+    margin-block-end: 0;
+  }
+}
+
+.cesta-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.cesta-portada {
+  width: 64px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+.cesta-info {
+  flex: 1;
+  min-width: 0;
+
+  h2 {
+    margin: 0 0 0.25rem;
+    font-size: var(--text-base);
+  }
+}
+
+.cesta-meta {
+  margin: 0 0 0.5rem;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.cesta-cantidad {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cesta-precio {
+  margin: 0;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+main dl div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding-block: 0.35rem;
+}
+
+main dl dd {
+  margin: 0;
+  font-weight: 600;
 }
