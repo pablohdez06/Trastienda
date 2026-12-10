@@ -27,7 +27,7 @@
   --color-neutral-200: #e8e7ed;
   --color-neutral-300: #e0dee7;
   --color-neutral-400: #d8d6e1;
-  --color-neutral-500: #ffa108;
+  --color-neutral-500: #bfbcce;
   --color-neutral-600: #a19db7;
   --color-neutral-700: #726c93;
   --color-neutral-800: #4c4862;
@@ -260,7 +260,7 @@ nav {
     }
   }
 
-  .autor {
+  .card-author {
     margin: 0;
     font-size: var(--text-sm);
     line-height: 1.4;

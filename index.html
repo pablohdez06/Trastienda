@@ -34,10 +34,10 @@
       <p>La Trastienda</p>
       <nav aria-label="Categorías del menú">
         <ul>
-          <li><a href="#novedades">INICIO</a></li>
+          <li><a href="index.html">INICIO</a></li>
           <li><a href="explorar.html">EXPLORAR</a></li>
-          <li><a href="detalle.html">CESTA</a></li>
-          <li><a href="carrito.html">PERFIL</a></li>
+          <li><a href="carrito.html">CESTA</a></li>
+          <li><a href="perfil.html">PERFIL</a></li>
         </ul>
       </nav>
     </aside>
@@ -46,7 +46,7 @@
   <main>
     <h1>Novela negra y thriller</h1>
         <p class="sinopsis">Descubre los títulos más intensos del género: misterios con giros inesperados, thrillers psicológicos y novelas que no te dejarán dormir. Selección actualizada cada semana por nuestro equipo de librería.</p>
-    <section>
+    <section id="novedades">
       <h2>Novedades</h2>
       <article>
         <h3><a href="detalle.html">La paciente silenciosa</a></h3>
@@ -76,21 +76,21 @@
         <img class="card-cover" src="img/El silencio de la ciudad blanca.jpg" alt="Portada de El silencio de la ciudad blanca">
         <span class="badge">Más vendido</span>
         <h3><a href="detalle.html">El silencio de la ciudad blanca</a></h3>
-        <p class="autor">Eva García Sáenz de Urturi</p>
+        <p class="card-author">Eva García Sáenz de Urturi</p>
         <p class="precio">20,90 €</p>
         <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
       </article>
       <article class="card">
         <span class="badge"></span>
         <h3><a href="detalle.html">Ciudad sin sombras</a></h3>
-        <p class="autor">Nombre Autor</p>
-        <p class="precio">16,90 €</p>
+        <p class="card-author">Nombre Autor</p>
+        <p class="precio">17,95 €</p>
         <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
       </article>
       <article class="card">
         <h3><a href="detalle.html">Lejos del silencio</a></h3>
-        <p class="autor">Nombre Autor</p>
-        <p class="precio">14,95 €</p>
+        <p class="card-author">Nombre Autor</p>
+        <p class="precio">21,00 €</p>
         <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
       </article>
     </section>
